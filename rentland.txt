@@ -1,0 +1,1 @@
+['101', 'Kathmandu', 'North', '4', '50000', 'NotAvailable', 'Aliza', '1', '7']
